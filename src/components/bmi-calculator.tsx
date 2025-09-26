@@ -131,7 +131,7 @@ export function BmiCalculator() {
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-2xl text-primary">
             <Calculator />
-            Calculator
+            CALCULATOR
           </CardTitle>
         </CardHeader>
         <CardContent>
